@@ -12,8 +12,8 @@ I am a Computer Science graduate (B.Sc., 2025) with hands-on experience in Pytho
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=avishkarchogale8&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false" height="175" />
-  <img src="https://streak-stats.demolab.com/?user=avishkarchogale8&theme=midnight-purple&hide_border=false" height="175" />
+  <img src="https://github-readme-stats.shion.dev/api?username=avishkarchogale8&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false" height="150" />
+  <img src="https://streak-stats.demolab.com/?user=avishkarchogale8&theme=midnight-purple&hide_border=false" height="150" />
 </p>
 
 ---
