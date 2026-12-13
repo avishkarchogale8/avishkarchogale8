@@ -49,6 +49,9 @@ I am a Computer Science graduate (B.Sc., 2025) with hands-on experience in Pytho
 * Developed a donor management application featuring automated donor-recipient matching logic.
 * Engineered input validation, multi-parameter filtering, and structured data handling.
 
+### 💻 Collaboration  Projects
+
+* **[AniWizard](https://github.com)** *(Java Spring Boot, React, MongoDB)* — Full-stack web application for movie and anime enthusiasts to rate, review, and track series using third-party media APIs.
 ---
 
 ### 💼 Experience & Training
